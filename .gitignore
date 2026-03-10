@@ -1,0 +1,57 @@
+############################
+# OS / Editor junk
+############################
+Thumbs.db
+Desktop.ini
+*$py.class
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# VS Code / Cursor
+.vscode/
+.history/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+env/
+venv/
+.venv/
+
+# Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Coverage / test outputs
+coverage/
+.nyc_output/
+*.lcov
+
+# Misc
+.idea/
+.sass-cache/
+.parcel-cache/
+.cache/
+*.iml
+
